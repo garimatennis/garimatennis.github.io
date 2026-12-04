@@ -191,6 +191,15 @@ footer p+p{margin-top:6px}
 .feat .btn.s{color:var(--rg);border-color:var(--rg)}
 @media(max-width:640px){.feat{grid-template-columns:1fr;text-align:center;padding:26px 22px}.play{margin:0 auto}.feat .btns{justify-content:center}}
 
+
+/* WTA toggle: set <body data-wta-state="ranked"> once she has a WTA ranking */
+body[data-wta-state="none"] .wta-on{display:none!important}
+body[data-wta-state="ranked"] .wta-off{display:none!important}
+body[data-wta-state="ranked"] #wta-tile{order:-1}
+.badge.b3{left:-34px;top:110px;animation:float 5s ease-in-out infinite -1.2s}
+.badge.b3 b{color:#7b2cbf}
+@media(max-width:560px){.badge.b3{left:-8px}}
+
 /* reveal */
 .rv{opacity:0;transform:translateY(30px);transition:opacity .8s ease,transform .8s ease}
 .rv.in{opacity:1;transform:none}
@@ -214,7 +223,7 @@ footer p+p{margin-top:6px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
-<body>
+<body data-wta-state="none">
 
 <nav><div class="wrap">
 <a class="brand" href="#top">Garima <span>K.</span></a>
@@ -240,13 +249,14 @@ footer p+p{margin-top:6px}
 </div>
 <div class="portrait">
 <div class="frame"><img src="garima-profile.jpg" alt="Garima Kalugade smiling with a championship trophy"></div>
+<div class="badge b3 wta-on"><small>WTA career high</small><b><span class="wta-rank">#0</span></b><small>Achieved <span class="wta-date">—</span></small></div>
 <div class="badge b1"><small>ITF career high</small><b>#1641</b><small>Achieved 30 Nov 2026</small></div>
 <div class="badge b2"><small>Icelandic Women's Tennis</small><b>2023 · 2024</b><small>Player of the Year</small></div>
 </div>
 </div>
 </header>
 
-<div class="ticker" aria-hidden="true"><div><span>Icelandic national champion at age 12<i>●</i>Multiple-time Icelandic champion<i>●</i>Icelandic Women's Tennis Player of the Year 2023 &amp; 2024<i>●</i>3× Tennis Europe U16 singles champion<i>●</i>Tennis Europe U16 doubles champion<i>●</i>ITF World Tennis career high #1641<i>●</i>AITA Women's Singles top 400<i>●</i></span><span>Icelandic national champion at age 12<i>●</i>Multiple-time Icelandic champion<i>●</i>Icelandic Women's Tennis Player of the Year 2023 &amp; 2024<i>●</i>3× Tennis Europe U16 singles champion<i>●</i>Tennis Europe U16 doubles champion<i>●</i>ITF World Tennis career high #1641<i>●</i>AITA Women's Singles top 400<i>●</i></span></div></div>
+<div class="ticker" aria-hidden="true"><div><span><span class="wta-on">WTA career high <span class="wta-rank">#0</span><i>●</i></span>Icelandic national champion at age 12<i>●</i>Multiple-time Icelandic champion<i>●</i>Icelandic Women's Tennis Player of the Year 2023 &amp; 2024<i>●</i>3× Tennis Europe U16 singles champion<i>●</i>Tennis Europe U16 doubles champion<i>●</i>ITF World Tennis career high #1641<i>●</i>AITA Women's Singles top 400<i>●</i></span><span><span class="wta-on">WTA career high <span class="wta-rank">#0</span><i>●</i></span>Icelandic national champion at age 12<i>●</i>Multiple-time Icelandic champion<i>●</i>Icelandic Women's Tennis Player of the Year 2023 &amp; 2024<i>●</i>3× Tennis Europe U16 singles champion<i>●</i>Tennis Europe U16 doubles champion<i>●</i>ITF World Tennis career high #1641<i>●</i>AITA Women's Singles top 400<i>●</i></span></div></div>
 
 <section id="featured"><div class="wrap">
 <div class="feat rv">
@@ -269,7 +279,7 @@ footer p+p{margin-top:6px}
 <p class="lede rv">Official rankings, each linked to its source.</p>
 <div class="rank-grid">
 <div class="rank rv"><div class="org">ITF World Tennis · Singles career high</div><div class="val" data-to="1641" data-pre="#">#1641</div><p>Highest singles ranking, achieved 30 Nov 2026.</p><a href="https://www.world.tennis/en/players/garima-nitinkumar-kalugade/800737950/ind/wt/s/overview/" target="_blank" rel="noopener">View on ITF ↗</a></div>
-<div class="rank rv"><div class="org">WTA · Singles</div><div class="val sm">Not listed yet</div><p>No entry on the WTA site yet.</p><a href="https://www.wtatennis.com/players?name=Kalugade" target="_blank" rel="noopener">Check WTA ↗</a></div>
+<div class="rank rv" id="wta-tile"><div class="org">WTA · Singles career high</div><div class="val wta-on"><span class="wta-rank">#0</span></div><p class="wta-on">Highest WTA singles ranking, achieved <span class="wta-date">—</span>.</p><div class="val sm wta-off">Not listed yet</div><p class="wta-off">No entry on the WTA site yet.</p><a class="wta-link" href="https://www.wtatennis.com/players?name=Kalugade" target="_blank" rel="noopener">WTA profile ↗</a></div>
 <div class="rank rv"><div class="org">AITA · Women's Singles</div><div class="val" data-to="400" data-pre="Top ">Top 400</div><p>All India Tennis Association, Maharashtra.</p><a href="https://buzzato.com/tennis/aita/player/449685/GARIMA-NITINKUMAR-KALUGADE" target="_blank" rel="noopener">AITA data ↗</a></div>
 <div class="rank rv"><div class="org">AITA · Girls U-18</div><div class="val" data-to="667" data-pre="#">#667</div><p>Best ranking, January 2026.</p><a href="https://buzzato.com/tennis/aita/player/449685/GARIMA-NITINKUMAR-KALUGADE" target="_blank" rel="noopener">AITA data ↗</a></div>
 </div>
@@ -298,8 +308,8 @@ footer p+p{margin-top:6px}
 <tr><td>Full name</td><td>Garima Nitinkumar Kalugade</td></tr>
 <tr><td>Year of birth</td><td>2010</td></tr>
 <tr><td>Federations</td><td>Tennis Iceland (TSÍ) · AITA, India (Maharashtra, reg. 449685)</td></tr>
+<tr><td>WTA ranking</td><td><span class="wta-on">Career high <span class="wta-rank">#0</span> singles (achieved <span class="wta-date">—</span>) · </span><span class="wta-off">Not listed yet · </span><a class="wta-link" href="https://www.wtatennis.com/players?name=Kalugade" target="_blank" rel="noopener">WTA profile</a></td></tr>
 <tr><td>ITF World Tennis ranking</td><td>Career high #1641 singles (achieved 30 Nov 2026) · <a href="https://www.world.tennis/en/players/garima-nitinkumar-kalugade/800737950/ind/wt/s/overview/" target="_blank" rel="noopener">ITF profile</a></td></tr>
-<tr><td>WTA ranking</td><td>Not listed yet · <a href="https://www.wtatennis.com/players?name=Kalugade" target="_blank" rel="noopener">check WTA</a></td></tr>
 <tr><td>AITA rankings</td><td>Women's Singles top 400 · Girls U-18 best #667 (Jan 2026)</td></tr>
 <tr><td>ITF player ID</td><td>800737950</td></tr>
 <tr><td>Plays</td><td><span class="ph">right / left-handed, backhand</span></td></tr>
