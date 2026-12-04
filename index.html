@@ -176,6 +176,21 @@ section{padding:96px 0;position:relative}
 footer{background:#071225;color:#8fa0bd;font-size:.85rem;padding:30px 0}
 footer p+p{margin-top:6px}
 
+
+/* featured RUV */
+#featured{background:var(--cream);color:var(--dark);padding:56px 0}
+.feat{display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center;background:#fff;border-radius:26px;padding:30px 34px;box-shadow:0 18px 44px rgba(15,30,60,.12);border-left:10px solid var(--rg);transition:transform .3s,box-shadow .3s}
+.feat:hover{transform:translateY(-4px);box-shadow:0 24px 54px rgba(15,30,60,.18)}
+.play{width:96px;height:96px;border-radius:50%;background:var(--rg);display:grid;place-items:center;text-decoration:none;box-shadow:0 0 0 0 rgba(200,85,43,.5);animation:pulse 2.2s infinite}
+.play::after{content:"";margin-left:8px;border-style:solid;border-width:18px 0 18px 30px;border-color:transparent transparent transparent #fff}
+@keyframes pulse{70%{box-shadow:0 0 0 22px rgba(200,85,43,0)}100%{box-shadow:0 0 0 0 rgba(200,85,43,0)}}
+.feat .eyebrow{color:var(--rg)}
+.feat h2{font-size:clamp(1.6rem,3.6vw,2.4rem);margin:8px 0 8px}
+.feat p{color:#4b5568;margin-bottom:18px;max-width:640px}
+.feat .btn.p{background:var(--rg);border-color:var(--rg);color:#fff}
+.feat .btn.s{color:var(--rg);border-color:var(--rg)}
+@media(max-width:640px){.feat{grid-template-columns:1fr;text-align:center;padding:26px 22px}.play{margin:0 auto}.feat .btns{justify-content:center}}
+
 /* reveal */
 .rv{opacity:0;transform:translateY(30px);transition:opacity .8s ease,transform .8s ease}
 .rv.in{opacity:1;transform:none}
@@ -203,7 +218,7 @@ footer p+p{margin-top:6px}
 
 <nav><div class="wrap">
 <a class="brand" href="#top">Garima <span>K.</span></a>
-<div class="links"><a href="#rankings">Rankings</a><a href="#profile">Profile</a><a href="#achievements">Achievements</a><a href="#media">Media</a><a href="#partners">Partners</a><a href="#contact">Contact</a></div>
+<div class="links"><a href="#featured">RÚV</a><a href="#rankings">Rankings</a><a href="#profile">Profile</a><a href="#achievements">Achievements</a><a href="#media">Media</a><a href="#partners">Partners</a><a href="#contact">Contact</a></div>
 </div></nav>
 <div class="slams" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 
@@ -220,6 +235,7 @@ footer p+p{margin-top:6px}
 <div class="btns">
 <a class="btn p" href="https://www.world.tennis/en/players/garima-nitinkumar-kalugade/800737950/ind/wt/s/overview/" target="_blank" rel="noopener">ITF World Tennis profile ↗</a>
 <a class="btn s" href="#partners">Partner with Garima</a>
+<a class="btn s" href="https://www.ruv.is/audskilid/2023-04-26-12-ara-islands-meistari-i-tennis" target="_blank" rel="noopener">▶ Watch on RÚV</a>
 </div>
 </div>
 <div class="portrait">
@@ -231,6 +247,21 @@ footer p+p{margin-top:6px}
 </header>
 
 <div class="ticker" aria-hidden="true"><div><span>Icelandic national champion at age 12<i>●</i>Multiple-time Icelandic champion<i>●</i>Icelandic Player of the Year 2023 &amp; 2024<i>●</i>3× Tennis Europe U16 singles champion<i>●</i>Tennis Europe U16 doubles champion<i>●</i>ITF World Tennis career high #1641<i>●</i>AITA Women's Singles top 400<i>●</i></span><span>Icelandic national champion at age 12<i>●</i>Multiple-time Icelandic champion<i>●</i>Icelandic Player of the Year 2023 &amp; 2024<i>●</i>3× Tennis Europe U16 singles champion<i>●</i>Tennis Europe U16 doubles champion<i>●</i>ITF World Tennis career high #1641<i>●</i>AITA Women's Singles top 400<i>●</i></span></div></div>
+
+<section id="featured"><div class="wrap">
+<div class="feat rv">
+<a class="play" href="https://www.ruv.is/audskilid/2023-04-26-12-ara-islands-meistari-i-tennis" target="_blank" rel="noopener" aria-label="Watch the RÚV feature"></a>
+<div>
+<span class="eyebrow">As featured on RÚV · Iceland's national broadcaster</span>
+<h2>The 12-year-old Icelandic tennis champion</h2>
+<p>RÚV's feature on Garima after her first national title, with a video story (in Icelandic) and an English radio episode.</p>
+<div class="btns" style="margin-top:0">
+<a class="btn p" href="https://www.ruv.is/audskilid/2023-04-26-12-ara-islands-meistari-i-tennis" target="_blank" rel="noopener">▶ Watch the RÚV feature</a>
+<a class="btn s" href="https://www.ruv.is/utvarp/spila/ruv-english-radio/34448/a8gm9r" target="_blank" rel="noopener">Listen in English ↗</a>
+</div>
+</div>
+</div>
+</div></section>
 
 <section id="rankings"><div class="wrap">
 <span class="eyebrow rv">Rankings</span>
